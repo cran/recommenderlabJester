@@ -23,6 +23,9 @@ rated 15 or more jokes.
 
 The text for the jokes are also available as a character vector of length 100
 in \code{JesterJokes}.
+
+ Freely available for research use when acknowledged with the
+ reference to Goldberg et al (2001).
 }
 %\source{
 %}
@@ -30,6 +33,7 @@ in \code{JesterJokes}.
 Ken Goldberg, Theresa Roeder, Dhruv Gupta, and  Chris Perkins.
 "Eigentaste: A Constant Time Collaborative Filtering Algorithm."
 Information Retrieval, 4(2), 133-151. July 2001.
+\doi{10.1023/A:1011419012209}
 }
 \examples{
 data(Jester)
